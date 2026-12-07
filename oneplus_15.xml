@@ -42,7 +42,7 @@
     <linkfile dest="kernel_platform/build/prebuilts/clang-tools" src="."/>
   </project>
   <project remote="clo-la" name="kernel_platform/prebuilts/jdk/jdk11" path="kernel_platform/prebuilts/jdk/jdk11" revision="6534511b85c006a29ee80870b4a6ccf87adba128" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel"/>
-  <project remote="clo-la" name="kernel_platform/prebuilts/rust" path="kernel_platform/prebuilts/rust" revision="6ff98fecc15373d056564f1ad13508f812d90fa9" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel" groups="ddk"/>
+  <project remote="clo-la" name="kernel_platform/prebuilts/rust" path="kernel_platform/prebuilts/rust" revision="918e62b5202791a7707ee3554030af543483bb26" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel" groups="ddk"/>
   <project remote="clo-la" name="kernel_platform/system/libufdt" path="kernel_platform/external/libufdt" revision="9b70f594cf149c7c73989c78f03d210f8aa1c1f6" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel"/>
   <project remote="clo-la" name="kernel_platform/system/tools/mkbootimg" path="kernel_platform/tools/mkbootimg" revision="3884b85673aef00c389ad63548bd5752a7d26bc2" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel"/>
   <project remote="clo-la" name="kernel_platform/toolchain/prebuilts/ndk/r26" path="kernel_platform/prebuilts/ndk-r26" revision="e535051ebc04204cec44bde38f62385d63180388" upstream="refs/heads/ks-kernel.lnx.5.0.r3-rel" groups="ddk"/>
